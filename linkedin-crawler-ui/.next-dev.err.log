@@ -1,0 +1,104 @@
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="layout" pagePath="(dashboard...">
+      <SegmentTrieNode>
+      <script>
+      <script>
+      <script>
+      <script>
+      <script>
+      <script>
+      <DashboardRouteLayout>
+        <DashboardShell>
+          <DashboardProvider value={{emailId:"_...", ...}}>
+            <LinkedInEngagementQueueProvider>
+              <AppPlatformProvider>
+                <DashboardAuthGate email="" password="" setEmail={function bound dispatchSetState} ...>
+                  <div className="min-h-scre...">
+                    <DashboardSidebar>
+                      <aside className="fixed top-...">
+                        <div>
+                        <DashboardPlatformSwitcher>
+                          <div className="mb-4 px-2">
+                            <p>
+                            <div className="border-out..." role="group" aria-label="Chọn nền t...">
+                              <button
+                                type="button"
+                                onClick={function onClick}
+                                className="flex-1 rounded-md px-2 py-2 font-sans text-[10px] font-bold tracking-wide u..."
+-                               fdprocessedid="0h2d4d"
+                              >
++                               LinkedIn
+                              <button
+                                type="button"
+                                onClick={function onClick}
+                                className="flex-1 rounded-md px-2 py-2 font-sans text-[10px] font-bold tracking-wide u..."
+-                               fdprocessedid="8ge2g"
+                              >
++                               Facebook
+                        <nav>
+                        <div className="space-y-1 p-2">
+                          <button
+                            type="button"
+                            onClick={function openAccountModal}
+                            className="flex w-full cursor-pointer items-center gap-3 px-4 py-3 text-left font-sans tex..."
+-                           fdprocessedid="71uzv"
+                          >
+                    ...
+                      <ZaloCrawlerConfigCard flow={{userId:"de...", ...}}>
+                        <section className="flex flex-...">
+                          <div className="border-out...">
+                            <div>
+                            <div>
+                            <div>
+                            <div>
+                            <div className="border-out...">
+                              <div className="flex flex-...">
+                                <div>
+                                <div className="flex flex-...">
+                                  <button
+                                    type="button"
+                                    className="border-outline-variant bg-surface hover:bg-surface-container-high inlin..."
+                                    onClick={function onClick}
+-                                   fdprocessedid="p2m4kl"
+                                  >
++                                   Xem danh sách
+                            ...
+                              <div className="border-out...">
+                                <div>
+                                <div className="grid gap-m...">
+                                  <div className="flex flex-...">
+                                    <label>
+                                    <input
+                                      className="border-outline-variant bg-surface focus:border-primary focus:ring-pri..."
+                                      type="text"
+                                      placeholder="Ví dụ: Hội chủ shop online"
+                                      value=""
+                                      onChange={function onChange}
+                                      disabled={true}
+-                                     fdprocessedid="kniq3"
+                                    >
+                                  <div className="flex flex-...">
+                                    <label>
+                                    <input
+                                      className="border-outline-variant bg-surface focus:border-primary focus:ring-pri..."
+                                      type="text"
+                                      placeholder="Mặc định = tên nhóm"
+                                      value=""
+                                      onChange={function onChange}
+                                      disabled={true}
+-                                     fdprocessedid="7k3eg"
+                                    >
+              ...
+ 

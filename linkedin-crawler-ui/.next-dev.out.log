@@ -1,0 +1,39 @@
+
+> linkedin-crawler-ui@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.127:3000
+- Environments: .env.local
+✓ Ready in 7.9s
+
+○ Compiling /zalo-crawl ...
+ GET /zalo-crawl 200 in 345ms (next.js: 39ms, application-code: 306ms)
+ GET /zalo-crawl 200 in 418ms (next.js: 156ms, application-code: 262ms)
+ GET /zalo-crawl 200 in 41ms (next.js: 11ms, application-code: 31ms)
+ GET /zalo-crawl 200 in 55ms (next.js: 10ms, application-code: 46ms)
+○ Compiling /quan-ly-nhom ...
+ GET / 200 in 2.4s (next.js: 2.1s, application-code: 291ms)
+ GET /quan-ly-nhom 200 in 3.3s (next.js: 3.1s, application-code: 161ms)
+ GET /quan-ly-nhom 200 in 77ms (next.js: 13ms, application-code: 64ms)
+ GET /Interaction 200 in 1410ms (next.js: 1331ms, application-code: 79ms)
+ GET /crawl-data 200 in 2.8s (next.js: 2.7s, application-code: 95ms)
+ GET /crawl-data 200 in 56ms (next.js: 6ms, application-code: 50ms)
+ GET /undefined/facebook/api/v1/user-scores 404 in 717ms (next.js: 585ms, application-code: 132ms)
+ GET /undefined/facebook/api/v1/user-scores 404 in 69ms (next.js: 8ms, application-code: 60ms)
+ GET /zalo-crawl 200 in 35ms (next.js: 6ms, application-code: 29ms)
+ GET /quan-ly-nhom 200 in 318ms (next.js: 148ms, application-code: 170ms)
+ GET /undefined/facebook/api/v1/groups 404 in 181ms (next.js: 56ms, application-code: 125ms)
+ GET /undefined/facebook/api/v1/groups 404 in 79ms (next.js: 20ms, application-code: 58ms)
+ GET /crawl-data 200 in 72ms (next.js: 30ms, application-code: 42ms)
+ GET /undefined/facebook/api/v1/intents 404 in 205ms (next.js: 32ms, application-code: 173ms)
+ GET /undefined/facebook/api/v1/intents 404 in 94ms (next.js: 12ms, application-code: 82ms)
+ GET /Interaction 200 in 52ms (next.js: 22ms, application-code: 30ms)
+ GET /undefined/facebook/api/v1/user-scores 404 in 79ms (next.js: 13ms, application-code: 66ms)
+ GET /undefined/facebook/api/v1/user-scores 404 in 71ms (next.js: 10ms, application-code: 62ms)
+ GET /quan-ly-nhom 200 in 34ms (next.js: 6ms, application-code: 28ms)
+ GET /undefined/facebook/api/v1/groups 404 in 124ms (next.js: 9ms, application-code: 115ms)
+ GET /undefined/facebook/api/v1/groups 404 in 67ms (next.js: 6ms, application-code: 61ms)
+ GET /zalo-crawl 200 in 57ms (next.js: 29ms, application-code: 28ms)
+[?25h
